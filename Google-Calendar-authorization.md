@@ -30,7 +30,7 @@ For scopes, leave everything empty.
 
 8. Create oauth client
 
-<img width="832" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/407d0219-c82b-4224-a036-e7f9a9c917f7">
+<img width="866" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/2385740a-9bbe-4c6a-96d9-7d834dc91960">
 
 Download JSON, name is `credentials.json`.
 
