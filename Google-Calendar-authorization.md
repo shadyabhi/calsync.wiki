@@ -26,6 +26,14 @@
 
 <img width="976" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/a13d6099-505c-4665-9426-04e809eef265">
 
+7. Choose external.
+
+<img width="847" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/30031667-9460-4514-96da-227ee24e599a">
+
+8. Create oauth client
+
+<img width="832" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/407d0219-c82b-4224-a036-e7f9a9c917f7">
+
 
 
 
