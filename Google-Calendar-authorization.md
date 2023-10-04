@@ -1,8 +1,10 @@
-1. Visit with the right logged-in user 
+# Login to console.cloud.google.com
+
+* Visit with the right logged-in user 
 
 `https://console.cloud.google.com/getting-started?authuser=2`
 
-2. Create new project or use existing project. 
+* Create new project or use existing project. 
 
 `https://console.cloud.google.com/projectcreate?authuser=2`
 
@@ -10,35 +12,33 @@
 
 <img width="1918" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/2e504f40-1f05-4eae-b0fa-18e60d27d4b2">
 
-3. Search "google calendar api" and choose "Google Calendar API" 
+# Navigate to "Google Calendar API" page and "Enable it"
+
+* Search "google calendar api" and choose "Google Calendar API" 
 
 <img width="1201" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/8b341154-4038-4a0d-9df9-5494fa0577eb">
 
-4. Enable Google Calendar API.
+* Enable Google Calendar API.
 
 <img width="759" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/5cf4d5db-4c8a-4cad-93ec-290b9092ce28">
 
-5. Create Credentials
+# Create credentials.json
+
+* Create Oauth Application
 
 <img width="1910" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/3f5a1a4d-8767-4573-8d07-9e35e0fb068c">
 
-6. Configure OAuth Consent Screen, choose External, and add your email ID as "Testing users".
+* Configure OAuth Consent Screen
+    * Choose `External`
+    * Add your email ID as "Testing users", otherwise you'll get the "App unverified error" while getting the token.
+    * For scopes, leave everything empty.
 
 <img width="847" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/30031667-9460-4514-96da-227ee24e599a">
 
-For scopes, leave everything empty.
-
-8. Create oauth client
+# Create oauth client
 
 <img width="866" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/2385740a-9bbe-4c6a-96d9-7d834dc91960">
 
-Download JSON, name is `credentials.json`.
+Download JSON, rename it to `credentials.json` and move to `~/.config/calsync/credentials.json`.
 
 <img width="986" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/d7fff0cc-5862-4505-a670-670167983deb">
-
-
-
-
-
-
-
