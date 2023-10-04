@@ -22,17 +22,19 @@
 
 <img width="1910" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/3f5a1a4d-8767-4573-8d07-9e35e0fb068c">
 
-6. Oauth client ID 
-
-<img width="976" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/a13d6099-505c-4665-9426-04e809eef265">
-
-7. Choose external.
+6. Configure OAuth Consent Screen, choose External
 
 <img width="847" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/30031667-9460-4514-96da-227ee24e599a">
+
+For scopes, leave everything empty.
 
 8. Create oauth client
 
 <img width="832" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/407d0219-c82b-4224-a036-e7f9a9c917f7">
+
+Download JSON, name is `credentials.json`.
+
+<img width="986" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/d7fff0cc-5862-4505-a670-670167983deb">
 
 
 
