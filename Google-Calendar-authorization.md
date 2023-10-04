@@ -14,6 +14,10 @@
 
 <img width="1201" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/8b341154-4038-4a0d-9df9-5494fa0577eb">
 
+4. Enable Google Calendar API.
+
+<img width="759" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/5cf4d5db-4c8a-4cad-93ec-290b9092ce28">
+
 
 
 
