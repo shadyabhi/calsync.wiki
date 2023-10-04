@@ -22,7 +22,7 @@
 
 <img width="1910" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/3f5a1a4d-8767-4573-8d07-9e35e0fb068c">
 
-6. Configure OAuth Consent Screen, choose External
+6. Configure OAuth Consent Screen, choose External, and add your email ID as "Testing users".
 
 <img width="847" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/30031667-9460-4514-96da-227ee24e599a">
 
