@@ -18,6 +18,15 @@
 
 <img width="759" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/5cf4d5db-4c8a-4cad-93ec-290b9092ce28">
 
+5. Create Credentials
+
+<img width="1910" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/3f5a1a4d-8767-4573-8d07-9e35e0fb068c">
+
+6. Oauth client ID 
+
+<img width="976" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/a13d6099-505c-4665-9426-04e809eef265">
+
+
 
 
 
