@@ -22,6 +22,10 @@ $ brew install shadyabhi/tap/calsync
 
 6. Enter this content in the textbox. 
 
+```
+(/usr/local/bin/calsync 2>&1) >> /usr/local/var/log/calsync.log
+```
+
 <img width="1026" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/7f537002-67fd-4285-a757-9e5efd800fb5">
 
 7. On top-left, click `File -> Save`, choose location as `/Application` and name it `Calsync.app`. 
