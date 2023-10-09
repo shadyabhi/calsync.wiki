@@ -6,11 +6,15 @@ $ brew install shadyabhi/tap/calsync
 
 2.  Open Automator
 
+<p align="center">
 <img align="center" width="600" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/ce9c8b7e-0a11-4fc4-a3f7-5104ba4a8e69">
+</p>
 
 3. Click `File -> New` on top-left. 
 
+<p align="center">
 <img width="342" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/e5819b20-8c95-4e37-9487-4bb247557bc2">
+</p>
 
 4. Choose `Application`
 
