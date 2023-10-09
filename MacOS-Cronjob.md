@@ -43,7 +43,9 @@ $ brew install shadyabhi/tap/calsync
 
 <p align="center">
 ![image](https://github.com/shadyabhi/calsync/assets/631797/f334b287-6e0c-4514-9026-f600ca922378)
+</p>
 
+<p align="center">
 ![image](https://github.com/shadyabhi/calsync/assets/631797/ebbb0a73-4656-4241-82b1-784b2a5f311e)
 </p>
 
