@@ -42,11 +42,8 @@ $ brew install shadyabhi/tap/calsync
 8. Open `/Application/Calsync.app`, then ensure that you choose the prompts. 
 
 <p align="center">
-![image](https://github.com/shadyabhi/calsync/assets/631797/f334b287-6e0c-4514-9026-f600ca922378)
-</p>
-
-<p align="center">
-![image](https://github.com/shadyabhi/calsync/assets/631797/ebbb0a73-4656-4241-82b1-784b2a5f311e)
+<img width="400" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/da500c72-5dba-42d9-9b3d-8d5061b1e5e0">
+<img width="400" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/c56cda8f-9e29-4bce-b9ce-99fbd1e95c31">
 </p>
 
 9. Setup a cron that runs every "x" minutes. Open `Terminal` and run `crontab -e`, paste the following:-
