@@ -81,5 +81,19 @@ $gcloud init
 ➤ gcloud projects create calsync-shadyabhi
 ```
 
+- Select project
+
+```
+➤ gcloud config set project calsync-shadyabhi
+Updated property [core/project].
+```
+
+- Enable Google Calendar
+
+```
+ ➤ gcloud services enable calendar-json.googleapis.com
+Operation "operations/acat.p2-582178116564-5d220b48-62d8-493b-b547-eef961491467" finished successfully.
+```
+
 
 
