@@ -75,5 +75,11 @@ $brew install --cask google-cloud-sdk
 $gcloud init
 ```
 
-Choose: `Create a new project`
+- Create new project, make sure its unique, I added my suffix to make sure its unique.
+
+```
+➤ gcloud projects create calsync-shadyabhi
+```
+
+
 
