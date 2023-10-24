@@ -1,3 +1,5 @@
+# Web on Google Cloud
+
 1. Login to console.cloud.google.com
 
 2. Visit with the right logged-in user 
@@ -63,13 +65,13 @@ Download JSON, rename it to `credentials.json` and move to `~/.config/calsync/cr
 
 - Install gcloud cli:- 
 
-```
-brew install --cask google-cloud-sdk
+```bash
+$brew install --cask google-cloud-sdk
 ```
 
 - Login, create new project:- 
 
-```
+```bash
 $gcloud init
 ```
 
