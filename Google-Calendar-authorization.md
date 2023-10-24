@@ -56,3 +56,22 @@ Download JSON, rename it to `credentials.json` and move to `~/.config/calsync/cr
 <p align="center">
 <img width="986" alt="image" src="https://github.com/shadyabhi/calsync/assets/631797/d7fff0cc-5862-4505-a670-670167983deb">
 </p>
+
+
+
+# CLI way
+
+- Install gcloud cli:- 
+
+```
+brew install --cask google-cloud-sdk
+```
+
+- Login, create new project:- 
+
+```
+$gcloud init
+```
+
+Choose: `Create a new project`
+
