@@ -95,10 +95,17 @@ Updated property [core/project].
 Operation "operations/acat.p2-582178116564-5d220b48-62d8-493b-b547-eef961491467" finished successfully.
 ```
 
-- Create service account
+- Create service account, provide right permissions. 
 
 ```
 ➤ gcloud iam service-accounts create calsync-sa
 Created service account [calsync-sa].
+
+➤ gcloud projects add-iam-policy-binding calsync-shadyabhi --member="serviceAccount:calsync-sa@calsync-shadyabhi.iam.gserviceaccount.com" --role="roles/owner"
 ```
+
+
+
+
+
 
