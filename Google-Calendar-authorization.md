@@ -66,13 +66,13 @@ Download JSON, rename it to `credentials.json` and move to `~/.config/calsync/cr
 - Install gcloud cli:- 
 
 ```bash
-$brew install --cask google-cloud-sdk
+➤ brew install --cask google-cloud-sdk
 ```
 
 - Login, create new project:- 
 
 ```bash
-$gcloud init
+➤ gcloud init
 ```
 
 - Create new project, make sure its unique, I added my suffix to make sure its unique.
@@ -91,7 +91,7 @@ Updated property [core/project].
 - Enable Google Calendar
 
 ```
- ➤ gcloud services enable calendar-json.googleapis.com
+➤ gcloud services enable calendar-json.googleapis.com
 Operation "operations/acat.p2-582178116564-5d220b48-62d8-493b-b547-eef961491467" finished successfully.
 ```
 
