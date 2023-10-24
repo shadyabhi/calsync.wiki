@@ -1,4 +1,4 @@
-# Web on Google Cloud
+# Web
 
 1. Login to console.cloud.google.com
 
@@ -61,7 +61,7 @@ Download JSON, rename it to `credentials.json` and move to `~/.config/calsync/cr
 
 
 
-# CLI way
+# CLI (incomplete)
 
 - Install gcloud cli:- 
 
@@ -103,6 +103,8 @@ Created service account [calsync-sa].
 
 ➤ gcloud projects add-iam-policy-binding calsync-shadyabhi --member="serviceAccount:calsync-sa@calsync-shadyabhi.iam.gserviceaccount.com" --role="roles/owner"
 ```
+
+
 
 
 
