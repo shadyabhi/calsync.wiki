@@ -95,5 +95,10 @@ Updated property [core/project].
 Operation "operations/acat.p2-582178116564-5d220b48-62d8-493b-b547-eef961491467" finished successfully.
 ```
 
+- Create service account
 
+```
+➤ gcloud iam service-accounts create calsync-sa
+Created service account [calsync-sa].
+```
 
